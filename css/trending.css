@@ -1,0 +1,435 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+.container {
+  width: 98%;
+  min-height: 100px;
+  background-image: linear-gradient(#225b68, #000000);
+  margin: auto;
+}
+.log-nav {
+  width: 98%;
+  margin: auto;
+  padding: 20px;
+  background-image: linear-gradient(to right, black, rgb(68, 68, 97));
+  display: flex;
+}
+.logo{
+  width: 70%;
+}
+.logo img {
+  margin-left: 70px;
+}
+.logo h3 {
+  margin-left: 70px;
+}
+.logo h3 {
+  color: cornsilk;
+  margin-top: 30px;
+}
+.bt button{
+width: 100px;
+height: 30px;
+margin-left: 60px;
+background-color: #9a6ee1;
+border-radius: 10px;
+
+}
+.bt button a{
+  text-decoration: none;
+  font-size: 16px;
+  color: rgb(243, 240, 240);
+}
+.trending {
+  width: 100%;
+  min-height: 100px;
+  margin-top: 50px;
+  margin: auto;
+  margin-left: 50px;
+}
+.trending h1 {
+  color: white;
+}
+.first {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  margin-top: 25px;
+}
+.dsa {
+  border: 2px solid #000;
+  width: 20%;
+  padding: 10px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.dsa img {
+  border: 1px solid #000;
+  background-color: rgb(150, 229, 233);
+  padding: 10px;
+  height: 150px;
+  margin-top: 10px;
+  width: 220px;
+  border-radius: 10px;
+  margin-left: 15px;
+}
+.dsa h2 {
+  margin-top: 20px;
+  color: white;
+  margin-left: 20px;
+}
+.dsa button {
+  width: 200px;
+  margin-top: 15px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+.python {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.python h2 {
+  margin-right: 100px;
+  margin-top: 15px;
+  color: white;
+}
+.python img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: antiquewhite;
+  width: 220px;
+  height: 150px;
+  padding: 40px;
+  border-radius: 10px;
+}
+.python button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+.first img {
+  text-align: center;
+}
+
+.devops {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.devops h2 {
+  margin-right: 100px;
+  margin-top: 15px;
+  color: white;
+}
+.devops img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(196, 160, 114);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.devops button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+.first img {
+  text-align: center;
+}
+
+.web {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.web h4 {
+  margin-right: 100px;
+  color: white;
+  font-size: 20px;
+}
+.web img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(200, 234, 141);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.web button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.second {
+  width: 90%;
+  display: flex;
+  margin: auto;
+  margin-top: 40px;
+}
+.second img {
+  text-align: center;
+}
+
+.sql {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.sql h2 {
+  margin-right: 140px;
+  margin-top: 10px;
+  color: white;
+}
+.sql img {
+  margin-top: 20px;
+  width: 200px;
+  border: 3px solid #000;
+  height: 155px;
+  border-radius: 10px;
+}
+.sql button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 30px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.dj {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.dj h2 {
+  margin-right: 100px;
+  margin-top: 15px;
+  color: white;
+}
+.dj img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(62, 97, 122);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.dj button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.data-ware {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.data-ware h2 {
+  margin-right: 90px;
+  margin-top: 15px;
+  color: white;
+  font-size: 22px;
+}
+.data-ware img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(192, 149, 200);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.data-ware button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.git {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.git h2 {
+  margin-right: 170px;
+  margin-top: 15px;
+  color: white;
+}
+.git img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(99, 235, 178);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.git button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.third {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  margin-left: 80px;
+  margin-top: 40px;
+}
+.space1 {
+  width: 12%;
+}
+
+.ai {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.ai h2 {
+  margin-right: 150px;
+  margin-top: 15px;
+  color: white;
+}
+.ai img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(188, 210, 92);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.ai button {
+  width: 200px;
+  margin-top: 19px;
+  text-align: center;
+  margin-left: 20px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.gen-ai {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.gen-ai h2 {
+  margin-right: 170px;
+  margin-top: 15px;
+  color: white;
+}
+.gen-ai img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(60, 103, 102);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.gen-ai button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
+
+.age-ai {
+  width: 20%;
+  border: 2px solid #000;
+  text-align: center;
+  margin-left: 30px;
+  background-color: rgb(49, 51, 57);
+  border-radius: 10px;
+}
+.age-ai h2 {
+  margin-right: 170px;
+  margin-top: 19px;
+  color: white;
+  font-size: 20px;
+}
+.age-ai img {
+  margin-top: 20px;
+  border: 3px solid #000;
+  background-color: rgb(236, 142, 142);
+  width: 220px;
+  height: 150px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.age-ai button {
+  width: 200px;
+  margin-top: 18px;
+  text-align: center;
+  margin-left: 6px;
+  height: 35px;
+  border-radius: 10px;
+  background-color: aquamarine;
+}
